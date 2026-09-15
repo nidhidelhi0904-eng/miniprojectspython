@@ -1,0 +1,31 @@
+
+======================================================================
+RESEARCH DATE: 11-08-2026 20:33
+TITLE: Religious and philosophical views of Albert Einstein
+URL: https://en.wikipedia.org/wiki/Religious_and_philosophical_views_of_Albert_Einstein
+
+SUMMARY:
+Albert Einstein's religious views have been widely studied and often misunderstood. Albert Einstein stated "I believe in Spinoza's God". He did not believe in a personal God who concerns himself with fates and actions of human beings, a view which he described as naïve. He clarified, however, that, "I am not an atheist", preferring to call himself an agnostic, or a "religious nonbeliever." In other interviews, he noted his belief in a cosmic "lawgiver" who sets the laws of the universe. Einstein also stated he did not believe in life after death, adding "one life is enough for me." He was closely involved in his lifetime with several humanist groups. Einstein rejected a conflict between science and religion, and held that cosmic religion, defined in his book by that title as one “which recognizes neither dogmas nor God made in man’s image,” was necessary for science.
+======================================================================
+
+======================================================================
+RESEARCH DATE: 11-08-2026 20:34
+TITLE: Mercury (element)
+URL: https://en.wikipedia.org/wiki/Mercury_(element)
+
+SUMMARY:
+Mercury is a chemical element; it has symbol Hg and atomic number 80. It is commonly known as quicksilver. A heavy, silvery d-block element, mercury is the only metallic element that is known to be liquid at standard temperature and pressure. As well as having the lowest freezing point, mercury has the lowest boiling point and subsequently the narrowest liquid state range of any metal at standard conditions.
+Mercury occurs in deposits throughout the world mostly as cinnabar (mercuric sulfide). The red pigment vermilion is obtained by grinding natural cinnabar or synthetic mercuric sulfide. Exposure to mercury and mercury-containing organic compounds is toxic to the nervous system, immune system and kidneys of humans and other animals; mercury poisoning can result from exposure to water-soluble forms of mercury (such as mercuric chloride or methylmercury) either directly or through mechanisms of biomagnification.
+Mercury is used in thermometers, barometers, manometers, sphygmomanometers, float valves, mercury switches, mercury relays, fluorescent lamps and other devices, but concerns about the element's toxicity have led to a reduction in the amount of mercury used in these instruments, or manufacturers not using it altogether. It remains in use in scientific research applications and in amalgam for dental restoration in some locales. It is also still used in fluorescent lighting, although the quantity of mercury used is now smaller. Electricity passed through mercury vapor in a fluorescent lamp produces short-wave ultraviolet light, which then causes the phosphor in the tube to fluoresce, making visible light.
+======================================================================
+
+======================================================================
+RESEARCH DATE: 24-08-2026 01:17
+TITLE: Robotics
+URL: https://en.wikipedia.org/wiki/Robotics
+
+SUMMARY:
+Robotics is the interdisciplinary study and practice of the design, construction, operation, and use of robots. A roboticist is someone who specializes in robotics. Robotics usually combines four aspects of design work: a power source (e.g. a battery), mechanical construction, a control system (electrical circuits), and software (run by remote control or artificial intelligence).
+The goal of most robotics is to design machines that can assist humans in various fields, such as agriculture, construction, domestic work, food processing, inventory management, manufacturing, medicine, military, mining, space exploration, and transportation.
+Robots impact humans by displacing workers. Some expect this to occur at an increasing rate, leading to proposed solutions such as basic income. Robotics is itself a lucrative business that creates careers, especially for postgraduates. Roboticists often aim to create machines that seem to interface naturally with humans. The field is under active research and development, with areas of interest including robot kinematics and quantum robotics.
+======================================================================

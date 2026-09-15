@@ -1,0 +1,724 @@
+{
+    "hard": {
+        "word": "hard",
+        "forms": [
+            "harder",
+            "more hard",
+            "hardest",
+            "most hard"
+        ],
+        "etymology": "From Middle English hard, from Old English heard, from Proto-West Germanic *hard(ī), from Proto-Germanic *harduz, from Proto-Indo-European *kort-ús, from *kret- (“strong, powerful”).",
+        "headlineExpansion": "hard (comparative harder or more hard, superlative hardest or most hard)",
+        "hyphenation": null,
+        "pronunciation": {
+            "ipa": "/hɑːd/",
+            "enpr": null,
+            "rhymes": null,
+            "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ad/LL-Q1860_%28eng%29-Vealhurl-hard.wav/LL-Q1860_%28eng%29-Vealhurl-hard.wav.mp3"
+        },
+        "partsOfSpeech": [
+            {
+                "partOfSpeech": "adj",
+                "senses": [
+                    {
+                        "definition": "Solid and firm.",
+                        "example": "Luckily she wasn’t there any more, no one was, when he returned from the Caribbean carnival damp-hatted and soaked through after being caught unprepared by a squall of hard, hot rain."
+                    },
+                    {
+                        "definition": "Resistant to pressure; difficult to break, cut, or penetrate.",
+                        "example": "This bread is so stale and hard, I can barely cut it."
+                    },
+                    {
+                        "definition": "Strong.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Containing alcohol.",
+                        "example": "hard cider, hard lemonade, hard seltzer, hard soda"
+                    },
+                    {
+                        "definition": "Very acidic or tannic.",
+                        "example": "While most 1974s remain hard, tannic, hollow wines lacking ripeness, flesh, and character, a number of the Graves estates did produce surprisingly spicy, interesting wines."
+                    },
+                    {
+                        "definition": "High in dissolved chemical salts, especially those of calcium.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Having the capability of being a permanent magnet by being a material with high magnetic coercivity (compare soft).",
+                        "example": null
+                    },
+                    {
+                        "definition": "Having a high energy (high frequency; short wavelength).",
+                        "example": "hard X-rays"
+                    },
+                    {
+                        "definition": "Made up of parallel rays, producing clearly defined shadows.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Difficult or requiring a lot of effort to do, understand, experience, or deal with.",
+                        "example": "a hard problem;  a hard question;  a hard topic"
+                    },
+                    {
+                        "definition": "Demanding a lot of effort to endure.",
+                        "example": "a hard life"
+                    },
+                    {
+                        "definition": "Severe, harsh, unfriendly, brutal.",
+                        "example": "a hard master;  a hard heart;  hard words;  a hard character"
+                    },
+                    {
+                        "definition": "Tough, muscular, badass.",
+                        "example": "He thinks he's well hard."
+                    },
+                    {
+                        "definition": "Excellent, impressive.",
+                        "example": "This song goes hard."
+                    },
+                    {
+                        "definition": "Difficult to resist or control; powerful.",
+                        "example": "The stag was too hard for the horse."
+                    },
+                    {
+                        "definition": "Hardened; having unusually strong defences.",
+                        "example": "a hard site"
+                    },
+                    {
+                        "definition": "Sexually aroused; having an erect penis.",
+                        "example": "I got so hard watching two hot girls wrestle each other on the beach."
+                    },
+                    {
+                        "definition": "Having muscles that are tightened as a result of intense, regular exercise.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Plosive.",
+                        "example": "There is a hard c in \"clock\" and a soft c in \"centre\"."
+                    },
+                    {
+                        "definition": "Unvoiced.",
+                        "example": "Hard k, t, s, ch, as distinguished from soft, g, d, z, j."
+                    },
+                    {
+                        "definition": "Velarized or plain, rather than palatalized.",
+                        "example": "The letter ж (ž) in Russian is always hard."
+                    },
+                    {
+                        "definition": "Rigid in the drawing or distribution of the figures; formal; lacking grace of composition.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Having disagreeable and abrupt contrasts in colour or shading.",
+                        "example": null
+                    },
+                    {
+                        "definition": "In a physical form, not digital.",
+                        "example": "a soft or hard copy; a digital or hard archive"
+                    },
+                    {
+                        "definition": "Using a manual or physical process, not by means of a software command.",
+                        "example": "a hard reboot or reset"
+                    },
+                    {
+                        "definition": "Far, extreme.",
+                        "example": "hard right, hard left"
+                    },
+                    {
+                        "definition": "Of silk: not having had the natural gum boiled off.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Of a market: having more demand than supply; being a seller's market.",
+                        "example": "Undercapitalized insurers cannot retain more catastrophe risks when the market is hard […]"
+                    },
+                    {
+                        "definition": "Hardcore.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Unquestionable; unequivocal.",
+                        "example": "hard evidence;  a hard requirement"
+                    },
+                    {
+                        "definition": "Having a comparatively larger or a ninety-degree angle.",
+                        "example": "At the intersection, there are two roads going to the left. Take the hard left."
+                    }
+                ]
+            },
+            {
+                "partOfSpeech": "adv",
+                "senses": [
+                    {
+                        "definition": "With much force or effort.",
+                        "example": "He hit the puck hard up the ice."
+                    },
+                    {
+                        "definition": "With difficulty.",
+                        "example": "His degree was hard earned."
+                    },
+                    {
+                        "definition": "So as to raise difficulties.",
+                        "example": "The question is hard set."
+                    },
+                    {
+                        "definition": "Compactly.",
+                        "example": "The lake had finally frozen hard."
+                    },
+                    {
+                        "definition": "Near, close.",
+                        "example": "At the intersection, bear hard left."
+                    }
+                ]
+            },
+            {
+                "partOfSpeech": "noun",
+                "senses": [
+                    {
+                        "definition": "A firm or paved beach or slope convenient for hauling vessels out of the water.",
+                        "example": "The Monastery's ironworks at Sowley were renowned for centuries but declined with the passing of the 'wooden walls' at Buckler's Hard — a great number of these ships having been built with timber from the Beaulieu Woods […]"
+                    },
+                    {
+                        "definition": "A tyre whose compound is softer than superhards, and harder than mediums.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Crack cocaine.",
+                        "example": null
+                    },
+                    {
+                        "definition": "Hard labor.",
+                        "example": "The prisoners were sentenced to three years' hard."
+                    }
+                ]
+            },
+            {
+                "partOfSpeech": "verb",
+                "senses": [
+                    {
+                        "definition": "To make hard, harden.",
+                        "example": "He knows vain men: he sees their harts that hard them In Guiles and Wiles, and will not hee regard them?"
+                    }
+                ]
+            }
+        ],
+        "synonyms": [
+            "adamantine",
+            "concrete",
+            "firm",
+            "granitic",
+            "grim",
+            "hard",
+            "inflexible",
+            "lithic",
+            "resistant",
+            "rigid",
+            "robust",
+            "solid",
+            "stiff",
+            "stout",
+            "sturdy",
+            "stony",
+            "tough",
+            "unbending",
+            "unyielding"
+        ],
+        "antonyms": [
+            "cushiony",
+            "flexible",
+            "soft",
+            "spongy",
+            "moldable",
+            "tender",
+            "yielding"
+        ],
+        "hypernyms": [],
+        "hyponyms": [
+            "indurate",
+            "obstinate",
+            "starched",
+            "stubborn",
+            "unshakeable",
+            "vitreous"
+        ],
+        "meronyms": [],
+        "holonyms": [],
+        "derived": [
+            "an old dog for a hard road",
+            "between a rock and a hard place",
+            "blow-hard",
+            "bone-hard",
+            "bone hard",
+            "cold hard cash",
+            "die-hard",
+            "do the hard yards",
+            "drive a hard bargain",
+            "dumb hard",
+            "fall on hard times",
+            "find out the hard way",
+            "forhard",
+            "give someone a hard time",
+            "go hard",
+            "go hard or go home",
+            "go hard with someone",
+            "hard act to follow",
+            "hard and fast",
+            "hard-and-fast",
+            "hard-arse",
+            "hard as a rock",
+            "hard as brazil",
+            "hard as Chinese algebra",
+            "hard as Chinese arithmetic",
+            "hard as iron",
+            "hard ask",
+            "hard as nails",
+            "hard-ass",
+            "hard-assed",
+            "hard-assery",
+            "hard as the nether millstone",
+            "hard atheism",
+            "hard atheist",
+            "hard at work",
+            "hardback",
+            "hardbacked",
+            "hardbag",
+            "hardbake",
+            "hardball",
+            "hardbeam",
+            "hard-bill",
+            "hard-block",
+            "hardboard",
+            "hardbody",
+            "hard-boil",
+            "hard-boiled",
+            "hard bop",
+            "hardbottom",
+            "hardbound",
+            "hard bread",
+            "hard Brexit",
+            "hard-brick",
+            "hard candy",
+            "hard case",
+            "hard cases make bad law",
+            "hard cash",
+            "hard charger",
+            "hard-charging",
+            "hard cheese",
+            "hard cider",
+            "hard clam",
+            "hard class",
+            "hard coal",
+            "hardcoal",
+            "hardcoat",
+            "hard-code",
+            "hard code",
+            "hard coded",
+            "hard copy",
+            "hard core",
+            "hard-core",
+            "hardcore",
+            "hard count",
+            "hard-counter",
+            "hard counter",
+            "hardcourt",
+            "hard court",
+            "hardcover",
+            "hardcovered",
+            "hard-cured",
+            "hard currency",
+            "hard deck",
+            "hard deletion",
+            "hard determinism",
+            "hard determinist",
+            "hard disc",
+            "hard disc drive",
+            "hard disk",
+            "hard disk drive",
+            "hard dough bread",
+            "hard drink",
+            "hard drive",
+            "harddrive",
+            "hard-driving",
+            "hard drop",
+            "hard drug",
+            "hard ears",
+            "hard-easy effect",
+            "hard edge",
+            "hard-edged",
+            "hard-edge painting",
+            "hardel",
+            "harden",
+            "harder daddy",
+            "hard error",
+            "harder than Chinese math",
+            "hardface",
+            "hard facts",
+            "hard fault",
+            "hard-favored",
+            "hard-favoured",
+            "hard-featured",
+            "hard feelings",
+            "hard fern",
+            "hardfern",
+            "hard-fisted",
+            "hardflip",
+            "hard float",
+            "hard-float",
+            "hard food",
+            "hard fork",
+            "hard freeze",
+            "hard g",
+            "hard gainer",
+            "hard going",
+            "hardgoods",
+            "hard goods",
+            "hard-grained",
+            "hardgrass",
+            "hard grass",
+            "hardground",
+            "hardhack",
+            "hard hand",
+            "hard handed",
+            "hardhanded",
+            "hard-handed",
+            "hard-handedly",
+            "hard-handedness",
+            "hard hat",
+            "hard head",
+            "hardheaded",
+            "hard-headed",
+            "hard-head",
+            "hardhead",
+            "hard-hearted",
+            "hardhearted",
+            "hard-heartedly",
+            "hard-heartedness",
+            "hard hit",
+            "hard inquiry",
+            "hardish",
+            "hard jade",
+            "hard kill",
+            "hard knock",
+            "hard knocks",
+            "hard labor",
+            "hard labour",
+            "hard-land",
+            "hard land",
+            "hard landing",
+            "hard landscaping",
+            "hard launch",
+            "hard-launch",
+            "hard-left",
+            "hard left",
+            "hard lemonade",
+            "hard lens",
+            "hard light",
+            "hard-line",
+            "hard line",
+            "hardline",
+            "hard-liner",
+            "hardliner",
+            "hard lines",
+            "hard link",
+            "hard liquor",
+            "hardlock",
+            "hardlooking",
+            "hard loser",
+            "hard-luck",
+            "hard luck",
+            "hard-luck story",
+            "hard luxury",
+            "hardly",
+            "hard man",
+            "hardman",
+            "hard maple",
+            "hard market",
+            "hard matte",
+            "hard measles",
+            "hard metal",
+            "hard milkwood",
+            "hard mode",
+            "hard money",
+            "hard-mouthed",
+            "hard multum",
+            "hard mutation",
+            "hard nail",
+            "hard neck",
+            "hardness",
+            "hard news",
+            "hard-nose",
+            "hard nose",
+            "hard nosed",
+            "hard-nosed",
+            "hardnosed",
+            "hard nut to crack",
+            "hard of hearing",
+            "hard of heart",
+            "hard of seeing",
+            "hard of thinking",
+            "hardometer",
+            "hard-on",
+            "hardon",
+            "hard on the eyes",
+            "hard out",
+            "hardpack",
+            "hardpacked",
+            "hardpad",
+            "hard palate",
+            "hard-pan",
+            "hardpan",
+            "hard pass",
+            "hardpaste",
+            "hard-paste",
+            "hard paste",
+            "hard paywall",
+            "hard pill",
+            "hard pill to swallow",
+            "hard pine",
+            "hardpoint",
+            "hard power",
+            "hardpressed",
+            "hard pull",
+            "hard put",
+            "hard R",
+            "hard r",
+            "hard radiation",
+            "hard rain",
+            "hard real-time",
+            "hard reboot",
+            "hard redirect",
+            "hard reset",
+            "hard return",
+            "hard right",
+            "hard-right",
+            "hard rock",
+            "hard rocker",
+            "hard roe",
+            "hard row to hoe",
+            "hard rubber",
+            "hard-run",
+            "hard sauce",
+            "hardscape",
+            "hard science",
+            "hard science fiction",
+            "hardscrabble",
+            "hard-scrabble",
+            "hard-sectored",
+            "hard sectoring",
+            "hard sell",
+            "hard-sell",
+            "hard seltzer",
+            "hard-set",
+            "hard-shell clam",
+            "hardshelled",
+            "hard-shell",
+            "hardshell",
+            "hardship",
+            "hard shoulder",
+            "hard sign",
+            "hard skill",
+            "hard sledding",
+            "hard soap",
+            "hardsome",
+            "hard space",
+            "hardsport",
+            "hardspun",
+            "hardstand",
+            "hard standing",
+            "hard start",
+            "hard steel",
+            "hardstep",
+            "hardstone",
+            "hard stop",
+            "hardstuck",
+            "hard stuff",
+            "hardstyle",
+            "hardsuit",
+            "hard swap",
+            "hard swearing",
+            "hard tack",
+            "hard-tack",
+            "hardtack",
+            "hardtail",
+            "hard target",
+            "hard tech",
+            "hard tick",
+            "hard-ticket",
+            "hard time",
+            "hard times",
+            "hard to come by",
+            "hard-to-get",
+            "hardtop",
+            "hard to please",
+            "hard to swallow",
+            "hard truth",
+            "hard up",
+            "hard-up",
+            "hard vacuum",
+            "hard vore",
+            "hardwall",
+            "hard war",
+            "hardware",
+            "hard water",
+            "hardway",
+            "hard way",
+            "hardwear",
+            "hard wheat",
+            "hard white",
+            "hard-wire",
+            "hard wired",
+            "hardwired",
+            "hardwood",
+            "hard word",
+            "hard words",
+            "hard work",
+            "hard worker",
+            "hardworking",
+            "hard X-ray",
+            "hard yakka",
+            "hard yards",
+            "have a hard time",
+            "have a hard time of it",
+            "have it hard",
+            "hit hard",
+            "hit one hard",
+            "hold hard",
+            "hold yew hard",
+            "learn the hard way",
+            "leather-hard",
+            "make hard work of",
+            "make someone hard to catch",
+            "microhard",
+            "Nintendo hard",
+            "no hard feelings",
+            "nonhard",
+            "NP-hard",
+            "old habits die hard",
+            "overhard",
+            "over hard",
+            "play hard to get",
+            "prehard",
+            "put the hard word on",
+            "Queen's hard bargain",
+            "rad-hard",
+            "ridden hard and put away wet",
+            "rock-hard",
+            "rock hard",
+            "rode hard and put up wet",
+            "school of hard knocks",
+            "semi-hard",
+            "semihard",
+            "stonehard",
+            "stone-hard",
+            "the hard way",
+            "too-hard basket",
+            "too hard basket",
+            "tryhard",
+            "try-hard",
+            "ultrahard",
+            "working hard or hardly working",
+            "English terms starting with",
+            "hard by"
+        ],
+        "related": [
+            "hardpeer",
+            "hardy",
+            "hard as nails"
+        ],
+        "coordinateTerms": [],
+        "descendants": [
+            {
+                "lang": "Tok Pisin",
+                "word": "hat"
+            },
+            {
+                "lang": "Finnish",
+                "word": "haarti"
+            },
+            {
+                "lang": "Spanish",
+                "word": "hard"
+            }
+        ]
+    },
+    "belie": {
+        "word": "belie",
+        "forms": [
+            "belies",
+            "belying",
+            "belay",
+            "belain"
+        ],
+        "etymology": "From Middle English belyen, beliggen, from Old English beliċġan, biliċġan (“to lie around, surround, hedge in, encompass”), from Proto-West Germanic *biliggjan, from Proto-Germanic *biligjaną (“to lie around”). Equivalent to be- (“around, by”) + lie (“to be positioned”).",
+        "headlineExpansion": "belie (third-person singular simple present belies, present participle belying, simple past belay, past participle belain)",
+        "hyphenation": null,
+        "pronunciation": {
+            "ipa": "/bɪˈlaɪ/",
+            "enpr": null,
+            "rhymes": null,
+            "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/En-us-belie.ogg/En-us-belie.ogg.mp3"
+        },
+        "partsOfSpeech": [
+            {
+                "partOfSpeech": "verb",
+                "senses": [
+                    {
+                        "definition": "To lie around; encompass.",
+                        "example": null
+                    },
+                    {
+                        "definition": "To surround; beleaguer.",
+                        "example": null
+                    }
+                ]
+            },
+            {
+                "partOfSpeech": "verb",
+                "senses": [
+                    {
+                        "definition": "To tell lies about.",
+                        "example": "Thou do’ſt bely him Percy, thou doſt bely him; / He never did encounter with Glendower:"
+                    },
+                    {
+                        "definition": "To give a false representation of.",
+                        "example": "Her smooth complexion and dark hair belie her actual age."
+                    },
+                    {
+                        "definition": "To contradict, to show (something) to be false.",
+                        "example": "Her obvious nervousness belied what she said."
+                    },
+                    {
+                        "definition": "To call a liar; to accuse of falsehood.",
+                        "example": "They haue belyed the Lord, and ſaid; It is not he, neither ſhall euill come vpon vs, neither ſhal we ſee ſwoꝛd noꝛ famine."
+                    },
+                    {
+                        "definition": "To fill with lies; to lie to.",
+                        "example": "No, ’tis Slander, / Whoſe edge is ſharper then the Sword, whoſe tongue / Out-venomes all the Wormes of Nyle, whoſe breath / Rides on the poſting windes, / and doth belye All corners of the World."
+                    },
+                    {
+                        "definition": "To show, evince or demonstrate (something) to be present, particularly something deemed contradictory or ironic.",
+                        "example": "A host of evidence is adduced by the accused, evidence whose sometimes self-contradictory nature belies a certain desperation"
+                    },
+                    {
+                        "definition": "To conceal the contradictory or ironic presence of (something).",
+                        "example": "His calm demeanor belied his inner sense of guilt."
+                    },
+                    {
+                        "definition": "To mimic; to counterfeit.",
+                        "example": "Which durſt with horſes hoofs that beat the ground / And Martial brass bely the thunders ſound."
+                    }
+                ]
+            }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "hypernyms": [],
+        "hyponyms": [],
+        "meronyms": [],
+        "holonyms": [],
+        "derived": [],
+        "related": [],
+        "coordinateTerms": [],
+        "descendants": []
+    }
+}
